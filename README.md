@@ -20,7 +20,7 @@ I'm currently looking for opportunities where I can contribute to real products,
 ## 🛠️ Tech Stack
 
 **Languages**
-- Dart, JavaScript, Python, C
+- Dart, Go, JavaScript, Python, C
 
 **Mobile Development**
 - Flutter, Android, iOS
@@ -36,35 +36,54 @@ I'm currently looking for opportunities where I can contribute to real products,
 **Tools & Workflow**
 - Git, GitHub, Postman, Linux, Docker
 
-## 📱 Featured Projects
+## 📱 Published Mobile Applications
 
-### ShopDesk — Grocery POS & Bookkeeping
+### 🧮 [ShopDesk — Grocery POS & Bookkeeping](https://play.google.com/store/apps/details?id=com.cold_thunder.sohoj_hishab)
 
-A mobile application designed to help small retailers manage their daily business operations.
+A mobile application designed to help small retailers manage daily business operations.
 
 - Product and inventory management
 - Sales, expenses, and business reports
 - Customer dues and supplier payments
-- Local data storage and backup/restore workflows
+- Local data storage and backup/restore
 
 **Technologies:** Flutter, Dart, Riverpod, Drift, SQLite, Supabase
 
-🔗 [Google Play Store](https://play.google.com/store/apps/details?id=com.cold_thunder.sohoj_hishab)
+### 🔤 [Kids ABC Learning](https://play.google.com/store/apps/details?id=com.kids_abc)
 
-### NavBuddy — Location-Sharing App
+An educational mobile application designed to help children learn English letters, numbers, and basic words through interactive learning activities.
+
+- Capital and lowercase English letters
+- Number recognition
+- Basic vocabulary learning
+- Interactive educational exercises
+
+**Platform:** Android
+
+### 💱 [Forex Genius Calculator](https://play.google.com/store/apps/details?id=com.cold_thunder.forex_genius_calculator)
+
+A mobile utility for calculating trading lot sizes and supporting risk management decisions.
+
+- Lot-size calculation based on account balance, risk percentage, and stop-loss levels
+- Support for multiple currency and trading instruments
+- Simple interface for quick calculations
+- Offline calculation availability after the required initial connection
+
+**Platform:** Android
+
+### 📍 NavBuddy — Location-Sharing App
 
 A mobile app project focused on location sharing and helping friends stay connected.
 
-**Technologies:** Flutter, Dart, Supabase/Firebase, as applicable to the current implementation.
+**Technologies:** Flutter, Dart, Supabase/Firebase, depending on the current implementation.
 
-🔗 [View my GitHub repositories](https://github.com/Cold-Thunder?tab=repositories)
+🔗 [Explore my GitHub repositories](https://github.com/Cold-Thunder?tab=repositories)
 
-### Other Projects
+---
 
-Explore my GitHub repositories for additional Flutter applications, UI implementations, and programming projects.
+## 🚀 App Publishing Experience
 
-🔗 [Browse all repositories](https://github.com/Cold-Thunder?tab=repositories)
-
+I have experience developing mobile applications and publishing them on app stores. My published Android applications demonstrate practical work across business utilities, educational apps, and financial calculation tools.
 ## 📈 What I'm Working On
 
 - Improving Flutter architecture and application maintainability.
